@@ -5,7 +5,7 @@
     I build high-performance, secure, AI-enabled, and fintech systems.
   </p>
 
-> <p>Shipping end-to-end products from concept to scale with real users.</p>
+> <p>Shipping end-to-end systems from concept to scale with real users.</p>
 
 </div>
 
