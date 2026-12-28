@@ -11,8 +11,13 @@
 
 ---
 
+### <img src="https://res.cloudinary.com/limpeja/image/upload/v1798493051/01a0a1ab-db3a-7360-95e3-33ee3d0978d8-c67ddeac-1bd3-478e-8d59-25928cf88bf0.jpeg-Photoroom_kzw0aa.png" alt="Helpers Logo" width="54" align="center"> Helpers- Apoio & Resgate
+> Infrastructure for humanity helpers, ded animals words, real rescue using geolocation.
 
-###  <img src="https://res.cloudinary.com/limpeja/image/upload/v1787167840/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa-Photoroom_hbss2m.png" alt="ChainFX Logo" width="54" align="center"> ChainFX- Agent-to-Agent Payments, Trust & Capability Infrastructure
+Playstore: https://play.google.com/store/apps/details?id=com.zoohelp.app&pcampaignid=web_share
+
+
+###  <img src="https://res.cloudinary.com/limpeja/image/upload/v1787167840/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa-Photoroom_hbss2m.png" alt="ChainFX Logo" width="54" align="center"> ChainFX- Agent Payments, Trust & Capability Infrastructure
 > Infrastructure for autonomous agents to discover, evaluate, purchase, execute, and settle digital capabilities programmatically.
 
 - A2A-ready agent architecture for agent identity, skills, and interoperable service interaction
