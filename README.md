@@ -12,7 +12,7 @@
 ---
 
 ### <img src="https://res.cloudinary.com/limpeja/image/upload/v1798493051/01a0a1ab-db3a-7360-95e3-33ee3d0978d8-c67ddeac-1bd3-478e-8d59-25928cf88bf0.jpeg-Photoroom_kzw0aa.png" alt="Helpers Logo" width="44" align="center"> Helpers- Apoio & Resgate
-> Saving lives through end-to-end technology, support and rescue infrastructure, user logic, and geolocation—combined with push notifications, fallback strategies, data persistence, and confirmation mechanisms.
+> Saving lives through end-to-end technology, support and rescue infrastructure, user logic, and geolocation combined with push notifications, fallback strategies, data persistence, and confirmation mechanisms.
 
 Playstore: https://play.google.com/store/apps/details?id=com.zoohelp.app&pcampaignid=web_share
 
